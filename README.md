@@ -2,7 +2,7 @@
 
 Computer Science (Machine Learning track) and Neuroscience at the University of Maryland, College Park. I build machine learning systems — self-supervised models over neural recordings, multi-agent LLM systems with evals and guardrails, and the infrastructure that makes both reproducible.
 
-Currently an ML Engineer Intern at **Lockheed Martin** (AI Consulting) and an Applied ML Engineer at the **National Center for Adaptive Neurotechnologies**, an NIH-funded lab.
+Currently a Machine Learning Engineer Intern at **Lockheed Martin** and an Applied ML Engineer at the **National Center for Adaptive Neurotechnologies**, an NIH-funded lab.
 
 ---
 
@@ -60,8 +60,10 @@ Supported by NIH P41 EB018783 and NYS SCIRB C38338GG.
 
 ## Experience
 
-**Lockheed Martin** — ML Engineer Intern *(May 2026 – present)*
-Multi-agent LLM system on Google ADK that statically scans repositories, classifies every LLM call site by task type, and recommends evaluation metrics; raised eval coverage from 0% to 76% across 12 services. Containerized inference services on Kubernetes serving real-time classification of high-frequency telemetry at sub-100ms latency. Own the CI/CD pipeline for a 6-person team.
+**Lockheed Martin AI Center** — Machine Learning Engineer Intern / Co-op *(Jun 2026 – present)*
+- Diagnosed a 12x slowdown in an aircraft disassembly-sequence planner by instrumenting 725 ranking decisions; shipped a modular ranking refactor for a **10x speedup (4 hours to 24 minutes)** and a formal recognition award.
+- Multi-agent LLM system on Google ADK that scans repositories, classifies every LLM call site and recommends evaluation metrics; raised eval coverage from **0% to 76% across 12 services**.
+- Containerized PyTorch inference on Docker and Kubernetes at **87 ms p95**; own CI/CD for a 6-person team; traced a production graph neural network failure to data drift.
 
 **National Center for Adaptive Neurotechnologies** — Applied ML Engineer, Neurotechnology *(Dec 2025 – present)*
 See research above.
@@ -83,7 +85,7 @@ Led design of Dopa-Link, a closed-loop BCI prototype for Parkinson's disease dem
 **Agents** Google ADK · Gemini API · MCP · multi-agent orchestration · tool calling · LLM evals and guardrails · hybrid RAG · sandboxed code execution · tracing  
 **ML** PyTorch · TensorFlow · scikit-learn · NumPy · pandas · autoencoders · transformers · LLMs · UMAP  
 **Data** BigQuery · DuckDB · MariaDB · Zarr  
-**Systems** Docker · Kubernetes · Linux · Slurm/HPC · CI/CD · REST APIs · Zarr  
+**Systems** Docker · Kubernetes · Linux · Slurm/HPC · CUDA · CI/CD · REST APIs  
 **Web** React · Node · Express · Flask · FastAPI
 
 ---
