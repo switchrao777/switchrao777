@@ -17,7 +17,7 @@ AI agents now analyze data on their own. On anything that drifts over time, the 
 - **Found the hole.** A published shuffle-based sanity check lets **93 to 96% of 5,853 false claims** through, on brain, wearable, energy and traffic data.
 - **Fixed it.** The replacement holds false alarms to **2 to 7% across 25 settings**, three EEG foundation models included, and still finds the real effect in all 20 settings with people and mice.
 - **Built the system.** Google ADK and Gemini agents that write and run their own analysis code, a reviewer agent, a guardrail callback, a sandbox for agent-written code, and traces of tokens, cost and latency.
-- **Shipped it.** A live Cloud Run service with a web page, an API and an MCP endpoint that any agent can call, hybrid retrieval with a citation gate (right passage in the top 5 for 26 of 30 papers), and a BigQuery version that turns 726K rows into 86K correlations in 5.8 seconds.
+- **Shipped it.** A live Cloud Run service with a web page, an API, an MCP server and an A2A agent that other agents can call, tested on Kubernetes on every push. Hybrid retrieval with a citation gate (right passage in the top 5 for 26 of 30 papers), and a BigQuery version that turns 726K rows into 86K correlations in 5.8 seconds.
 
 **[Try it live](https://test-the-test-933706116864.us-east1.run.app)** · [Code and results](https://github.com/switchrao777/test-the-test)
 
@@ -82,7 +82,7 @@ Led design of Dopa-Link, a closed-loop BCI prototype for Parkinson's disease dem
 ## Tools
 
 **Languages** Python · Java · C/C++ · TypeScript/JavaScript · SQL · MATLAB · OCaml · Bash  
-**Agents** Google ADK · Gemini API · MCP · multi-agent orchestration · tool calling · LLM evals and guardrails · hybrid RAG · sandboxed code execution · tracing  
+**Agents** Google ADK · Gemini API · MCP · A2A · multi-agent orchestration · tool calling · LLM evals and guardrails · hybrid RAG · sandboxed code execution · tracing  
 **ML** PyTorch · TensorFlow · scikit-learn · NumPy · pandas · autoencoders · transformers · LLMs · UMAP  
 **Cloud and data** Google Cloud · Cloud Run · BigQuery · DuckDB · MariaDB · Zarr  
 **Systems** Docker · Kubernetes · Linux · Slurm/HPC · CUDA · CI/CD · REST APIs  
