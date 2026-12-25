@@ -1,8 +1,25 @@
 # Suchith Rao
 
-Computer Science (Machine Learning track) and Neuroscience at the University of Maryland, College Park. I build machine learning systems — self-supervised models over neural recordings, multi-agent LLM tooling, and the infrastructure that makes both reproducible.
+Computer Science (Machine Learning track) and Neuroscience at the University of Maryland, College Park. I build machine learning systems — self-supervised models over neural recordings, multi-agent LLM systems with evals and guardrails, and the infrastructure that makes both reproducible.
 
 Currently an ML Engineer Intern at **Lockheed Martin** (AI Consulting) and an Applied ML Engineer at the **National Center for Adaptive Neurotechnologies**, an NIH-funded lab.
+
+---
+
+## Agents and evals
+
+### Test the Test: evals and guardrails for AI data agents
+
+[![tests](https://github.com/switchrao777/test-the-test/actions/workflows/tests.yml/badge.svg)](https://github.com/switchrao777/test-the-test/actions/workflows/tests.yml)
+
+AI agents now analyze data on their own. On anything that drifts over time, the standard test says yes even when the signal belongs to **the wrong person**.
+
+- **Found the hole.** A published shuffle-based sanity check lets **93 to 96% of 5,853 false claims** through, on brain, wearable, energy and traffic data.
+- **Fixed it.** The replacement holds false alarms to **2 to 7% across 25 settings**, three EEG foundation models included, and still finds the real effect in all 20 settings with people and mice.
+- **Built the system.** Google ADK and Gemini agents that write and run their own analysis code, a reviewer agent, a guardrail callback, a sandbox for agent-written code, and traces of tokens, cost and latency.
+- **Shipped the tools.** An MCP server, hybrid retrieval with a citation gate (right passage in the top 5 for 26 of 30 papers), and a BigQuery version that turns 726K rows into 86K correlations in 5.8 seconds.
+
+[Code and results](https://github.com/switchrao777/test-the-test)
 
 ---
 
@@ -20,6 +37,8 @@ Learned pre-stimulus spectral representations beat a per-block shuffle null in 7
 
 Every step survives within-block cross-validation, shuffle nulls with the rat as the unit of analysis, regression on M-response and background EMG, and a pre-conditioning sham.
 
+The pipeline now covers 8 rats and 3.45 million trials.
+
 Supported by NIH P41 EB018783 and NYS SCIRB C38338GG.
 
 [Poster](https://doi.org/10.5281/zenodo.24489072) · [Abstract](https://www.abstractsonline.com/pp8/#!/21503/presentation/34791) · [Code](https://github.com/switchrao777/hroc-ncan)
@@ -30,6 +49,7 @@ Supported by NIH P41 EB018783 and NYS SCIRB C38338GG.
 
 | Project | What it does | Stack |
 |---|---|---|
+| [**test-the-test**](https://github.com/switchrao777/test-the-test) | Evaluation and guardrails for AI data agents. Shows that a published shuffle-based sanity check lets 93 to 96% of 5,853 false claims through on time-series data; a replacement holds false alarms to 2 to 7% across 25 settings. Multi-agent system with a guardrail callback, sandboxed agent-written code, a reviewer agent, an MCP server, hybrid retrieval and a BigQuery version over 726K rows. | Python, Google ADK, Gemini API, MCP, PyTorch, BigQuery |
 | [**hroc-ncan**](https://github.com/switchrao777/hroc-ncan) | The ARC pipeline above. Includes decoders for two undocumented binary archive formats, a Zarr trial store, autoencoder training, and every figure in the poster. | Python, PyTorch, Zarr, NumPy, SciPy |
 | [**warp-trap-lab**](https://github.com/switchrao777/warp-trap-lab) | Batched 3D particle simulation in NVIDIA Warp comparing explicit vs. semi-implicit (symplectic) Euler integration. Stability-boundary sweep, analytical validation, CPU/CUDA benchmarks. | Python, NVIDIA Warp, CUDA |
 | [**warp-trap-explorer**](https://github.com/switchrao777/warp-trap-explorer) | Interactive explorer for integrator stability, companion to the simulation above. | React, TypeScript |
@@ -59,9 +79,11 @@ Led design of Dopa-Link, a closed-loop BCI prototype for Parkinson's disease dem
 
 ## Tools
 
-**Languages** Python · Java · C/C++ · TypeScript/JavaScript · SQL · MATLAB · OCaml · Bash
-**ML** PyTorch · TensorFlow · scikit-learn · NumPy · pandas · autoencoders · transformers · LLMs · UMAP
-**Systems** Docker · Kubernetes · Linux · Slurm/HPC · CI/CD · REST APIs · Zarr
+**Languages** Python · Java · C/C++ · TypeScript/JavaScript · SQL · MATLAB · OCaml · Bash  
+**Agents** Google ADK · Gemini API · MCP · multi-agent orchestration · tool calling · LLM evals and guardrails · hybrid RAG · sandboxed code execution · tracing  
+**ML** PyTorch · TensorFlow · scikit-learn · NumPy · pandas · autoencoders · transformers · LLMs · UMAP  
+**Data** BigQuery · DuckDB · MariaDB · Zarr  
+**Systems** Docker · Kubernetes · Linux · Slurm/HPC · CI/CD · REST APIs · Zarr  
 **Web** React · Node · Express · Flask · FastAPI
 
 ---
